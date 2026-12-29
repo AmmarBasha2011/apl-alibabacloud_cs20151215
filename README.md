@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة alibabacloud_cs20151215 للغة APL
 
 مكتبة alibabacloud_cs20151215 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `alibabacloud_cs20151215`.
